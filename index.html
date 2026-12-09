@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="スマホ自動化ラボは、Android・AI・便利ツールで毎日の面倒を減らす実践型メディアです。">
+  <meta name="theme-color" content="#101827">
+  <title>スマホ自動化ラボ｜面倒な作業は、スマホとAIに任せよう。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#142033;--muted:#64748b;--line:#e7edf4;--paper:#f7f9fc;--navy:#101827;--blue:#3867f5;--cyan:#42c7d9;--lime:#c7f36b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans JP",sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--navy);color:#d7e2f0;font-size:12px;letter-spacing:.08em}.topbar .wrap{display:flex;justify-content:space-between;padding:9px 0}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.head{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.04em;font-size:19px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:19px;box-shadow:0 6px 16px #3867f533}
+    nav{display:flex;gap:26px;font-size:13px;font-weight:700;color:#526176}nav a:hover{color:var(--blue)}.nav-cta{background:var(--navy);color:#fff;padding:10px 16px;border-radius:9px}
+    .hero{background:var(--navy);color:white;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-120px;top:-300px;background:radial-gradient(circle,#3867f566,transparent 68%)}.hero:after{content:"";position:absolute;width:400px;height:400px;border-radius:50%;right:15%;bottom:-330px;background:radial-gradient(circle,#42c7d944,transparent 68%)}
+    .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:88px 0 92px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:2px;background:var(--lime)}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.28;letter-spacing:-.055em;margin:20px 0}.hero p{color:#bdc9da;font-size:15px;max-width:560px;line-height:2}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:10px;font-size:13px;font-weight:800;transition:.2s}.btn-primary{background:var(--lime);color:#182333}.btn-ghost{border:1px solid #ffffff44;color:#fff}.btn:hover{transform:translateY(-2px)}
+    .visual{min-height:310px;position:relative;display:grid;place-items:center}.orbit{width:280px;height:280px;border:1px solid #ffffff2b;border-radius:50%;display:grid;place-items:center;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff1b;border-radius:50%}.orbit:before{inset:28px}.orbit:after{inset:58px}.phone{width:145px;height:250px;border:5px solid #c7d5e7;border-radius:27px;background:linear-gradient(160deg,#f9fcff,#dce9ff);box-shadow:0 25px 70px #0008;position:relative;z-index:2;padding:26px 12px 12px;color:var(--ink)}
+    .phone:before{content:"";position:absolute;width:44px;height:8px;border-radius:8px;background:#8b9ab0;top:9px;left:calc(50% - 22px)}.screen-label{font-size:9px;font-weight:800;color:#64748b}.screen-title{font-size:15px;font-weight:800;line-height:1.4;margin:7px 0 14px}.app-tile{background:white;border-radius:10px;padding:8px;margin:7px 0;box-shadow:0 3px 10px #1d355710;display:flex;align-items:center;gap:7px;font-size:9px;font-weight:700}.app-icon{width:22px;height:22px;border-radius:7px;background:#e8efff;color:var(--blue);display:grid;place-items:center;font-size:12px}
+    .float{position:absolute;z-index:3;background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;box-shadow:0 12px 30px #0003;font-size:11px;font-weight:800}.float.one{top:38px;right:0}.float.two{bottom:35px;left:0}.float b{color:var(--blue);font-size:15px;display:block}
+    .trust{border-bottom:1px solid var(--line);background:#fff}.trust .wrap{display:flex;justify-content:space-between;gap:18px;padding:19px 0;color:#758397;font-size:11px;font-weight:700;letter-spacing:.06em;flex-wrap:wrap}
+    section{padding:78px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}.kicker{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.15em}.section-head h2{font-size:29px;letter-spacing:-.04em;margin:7px 0 0}.section-head p{color:var(--muted);font-size:13px;margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{border:1px solid var(--line);border-radius:15px;padding:22px;background:#fff;transition:.2s}.cat:hover{border-color:#b9c9ff;transform:translateY(-3px);box-shadow:0 12px 28px #1420330b}.cat-icon{width:43px;height:43px;border-radius:12px;background:#eef2ff;display:grid;place-items:center;font-size:20px;margin-bottom:17px}.cat:nth-child(2) .cat-icon{background:#e8fbfc}.cat:nth-child(3) .cat-icon{background:#f2f8e5}.cat:nth-child(4) .cat-icon{background:#fff3e8}.cat h3{font-size:15px;margin:0 0 7px}.cat p{font-size:11px;color:var(--muted);margin:0;line-height:1.8}
+    .featured{background:var(--paper)}.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.article{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:.2s}.article:hover{transform:translateY(-3px);box-shadow:0 14px 30px #1420330c}.thumb{height:155px;background:linear-gradient(135deg,#182a49,#3159a6);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;color:#fff}.thumb:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff33;border-radius:50%;right:-20px;top:-75px}.thumb:after{content:"";position:absolute;width:130px;height:130px;border:1px solid #ffffff22;border-radius:50%;right:10px;top:-45px}.thumb .symbol{font-size:48px;position:relative;z-index:1;filter:drop-shadow(0 8px 10px #0004)}.thumb.cyan{background:linear-gradient(135deg,#124455,#20a7b5)}.thumb.green{background:linear-gradient(135deg,#294b35,#85ad48)}.article-body{padding:19px}.tag{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:.06em}.article h3{font-size:15px;line-height:1.6;margin:8px 0}.article p{font-size:11px;color:var(--muted);margin:0 0 14px}.meta{font-size:10px;color:#91a0b3}
+    .guide{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.guide-panel{background:var(--navy);border-radius:18px;padding:30px;color:#fff;position:relative;overflow:hidden}.guide-panel:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#3867f544;right:-70px;bottom:-120px}.guide-panel h3{font-size:22px;line-height:1.5;margin:10px 0}.guide-panel p{font-size:12px;color:#bdc9da}.guide-list{display:grid;gap:16px}.guide-item{display:flex;gap:14px}.num{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:#eef2ff;color:var(--blue);font-weight:800;font-size:12px;display:grid;place-items:center}.guide-item h4{font-size:13px;margin:0 0 4px}.guide-item p{font-size:11px;color:var(--muted);margin:0}
+    .newsletter{background:#eef3ff}.newsbox{display:flex;justify-content:space-between;align-items:center;gap:30px}.newsbox h2{font-size:24px;margin:0 0 6px}.newsbox p{font-size:12px;color:var(--muted);margin:0}.newsbox .btn{background:var(--blue);color:#fff;white-space:nowrap}
+    footer{background:var(--navy);color:#fff;padding:42px 0 25px}.foot-top{display:flex;justify-content:space-between;gap:25px;padding-bottom:28px;border-bottom:1px solid #ffffff20}.foot-brand p{font-size:11px;color:#aab8ca;max-width:330px}.foot-links{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:#c5d0df}.copyright{padding-top:20px;color:#8493a8;font-size:10px;display:flex;justify-content:space-between;gap:15px}
+    .notice{font-size:10px;color:#8493a8;margin-top:18px}
+    @media(max-width:800px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding:62px 0 52px;gap:18px}.visual{min-height:280px}.categories{grid-template-columns:repeat(2,1fr)}.articles{grid-template-columns:1fr}.article{display:grid;grid-template-columns:130px 1fr}.thumb{height:100%;min-height:160px}.guide{grid-template-columns:1fr;gap:25px}.section-head{display:block}.section-head p{margin-top:8px}.newsbox{display:block}.newsbox .btn{margin-top:18px}.foot-top,.copyright{display:block}.foot-links{margin-top:20px}.copyright span{display:block;margin-top:8px}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1120px)}.topbar .wrap{font-size:10px}.brand{font-size:16px}.hero-inner{padding-top:48px}h1{font-size:35px}.categories{gap:10px}.cat{padding:16px}.cat h3{font-size:13px}.article{grid-template-columns:105px 1fr}.thumb{min-height:170px}.article-body{padding:13px}.article h3{font-size:13px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>SMARTPHONE AUTOMATION & AI MEDIA</span><span>毎日の「面倒」を、仕組みでなくす。</span></div></div>
+  <header><div class="wrap head">
+    <a class="brand" href="#"><span class="logo">⚡</span><span>スマホ自動化ラボ</span></a>
+    <nav><a href="#categories">テーマ</a><a href="#articles">記事</a><a href="#start">はじめ方</a><a class="nav-cta" href="#articles">記事を読む →</a></nav>
+  </div></header>
+  <main>
+    <section class="hero"><div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow">SMARTER LIFE, LESS WORK</div>
+        <h1>面倒な作業は、<br><span style="color:var(--lime)">スマホとAI</span>に任せよう。</h1>
+        <p>毎日くり返す小さな作業から、仕事の効率化まで。スマホ自動化ラボは、初心者でも試せる自動化の方法とAI活用術を、わかりやすく実践的に紹介するメディアです。</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#articles">自動化のヒントを見る ↗</a><a class="btn btn-ghost" href="#categories">テーマから探す</a></div>
+      </div>
+      <div class="visual" aria-label="スマートフォンの自動化イメージ">
+        <div class="orbit"><div class="phone"><div class="screen-label">MY AUTOMATION</div><div class="screen-title">今日の作業を<br>自動化しよう。</div><div class="app-tile"><span class="app-icon">☀</span>朝のルーティン</div><div class="app-tile"><span class="app-icon">⌁</span>通知を整理</div><div class="app-tile"><span class="app-icon">✦</span>AIにおまかせ</div><div class="app-tile"><span class="app-icon">✓</span>自動実行 ON</div></div></div>
+        <div class="float one"><b>−30 min</b>毎日の手間を削減</div><div class="float two"><b>24 / 7</b>自動で動く仕組み</div>
+      </div>
+    </div></section>
+    <div class="trust"><div class="wrap"><span>ANDROID AUTOMATION</span><span>AI TOOLS</span><span>WORKFLOW TIPS</span><span>BEGINNER FRIENDLY</span></div></div>
+    <section id="categories"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">EXPLORE TOPICS</div><h2>知りたいテーマから探す</h2></div><p>難しい専門知識より、すぐ試せる実用性を大切に。</p></div>
+      <div class="categories">
+        <a class="cat" href="#articles"><div class="cat-icon">📱</div><h3>スマホ自動化</h3><p>MacroDroidなどを使って、Androidの面倒な操作を自動化。</p></a>
+        <a class="cat" href="#articles"><div class="cat-icon">✦</div><h3>AI活用術</h3><p>ChatGPTなどのAIを、日常や仕事でもっと便利に使う方法。</p></a>
+        <a class="cat" href="#articles"><div class="cat-icon">⚙️</div><h3>仕事の効率化</h3><p>ツール連携やワークフローで、くり返し作業を減らす。</p></a>
+        <a class="cat" href="#articles"><div class="cat-icon">🔎</div><h3>ツール比較</h3><p>料金・使いやすさ・できることを比べて選び方を紹介。</p></a>
+      </div>
+    </div></section>
+    <section class="featured" id="articles"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">LATEST GUIDES</div><h2>まず読んでほしい記事</h2></div><p>初めての人にもわかる、実践ガイド。</p></div>
+      <div class="articles">
+        <article class="article"><div class="thumb"><div class="symbol">📲</div></div><div class="article-body"><div class="tag">SMARTPHONE AUTOMATION</div><h3>MacroDroid入門｜Androidの操作を自動化する第一歩</h3><p>「トリガー・アクション・条件」の基本から、最初のマクロ作成まで。</p><div class="meta">入門ガイド ・ 公開準備中</div></div></article>
+        <article class="article"><div class="thumb cyan"><div class="symbol">✦</div></div><div class="article-body"><div class="tag">AI GUIDE</div><h3>ChatGPTを毎日の作業に活用するための基本アイデア</h3><p>調べる・整理する・文章を作る。AIに任せやすい作業を紹介。</p><div class="meta">活用ガイド ・ 公開準備中</div></div></article>
+        <article class="article"><div class="thumb green"><div class="symbol">⚡</div></div><div class="article-body"><div class="tag">WORKFLOW</div><h3>自動化できる作業・できない作業を見分けるコツ</h3><p>時間をかける価値がある自動化を見つける、シンプルな考え方。</p><div class="meta">実践ノウハウ ・ 公開準備中</div></div></article>
+      </div>
+      <p class="notice">※上記はサイト公開用の初期記事テーマです。本文を作成・確認したうえで順次公開します。</p>
+    </div></section>
+    <section id="start"><div class="wrap guide">
+      <div class="guide-panel"><div class="eyebrow">START SMALL</div><h3>自動化は、ひとつの「面倒」をなくすところから。</h3><p>いきなり複雑な仕組みを作る必要はありません。毎日くり返す操作をひとつ選び、小さく試して、少しずつ便利にしていきましょう。</p><a class="btn btn-primary" href="#articles">ガイドをチェック →</a></div>
+      <div><div class="kicker">3 SIMPLE STEPS</div><h2 style="font-size:27px;letter-spacing:-.04em;margin:8px 0 24px">自動化を始める3ステップ</h2><div class="guide-list">
+        <div class="guide-item"><div class="num">01</div><div><h4>面倒な作業をひとつ選ぶ</h4><p>毎日くり返している操作や、忘れがちな作業を見つけます。</p></div></div>
+        <div class="guide-item"><div class="num">02</div><div><h4>自分に合うツールを選ぶ</h4><p>スマホだけでできるのか、AIや外部サービスが必要かを整理。</p></div></div>
+        <div class="guide-item"><div class="num">03</div><div><h4>小さく設定して試す</h4><p>まずは簡単な自動化から。動作を確認しながら改善します。</p></div></div>
+      </div></div>
+    </div></section>
+    <section class="newsletter"><div class="wrap newsbox"><div><h2>便利な仕組みを、ひとつずつ。</h2><p>新しい記事や役立つ自動化アイデアを、これから追加していきます。</p></div><a class="btn" href="#articles">記事一覧を見る ↗</a></div></section>
+  </main>
+  <footer><div class="wrap"><div class="foot-top"><div class="foot-brand"><a class="brand" href="#"><span class="logo">⚡</span><span>スマホ自動化ラボ</span></a><p>スマホ・AI・自動化ツールを活用して、毎日の面倒を減らすための実践型メディア。</p></div><div class="foot-links"><a href="#categories">テーマ</a><a href="#articles">記事</a><a href="#start">はじめ方</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a></div></div><div class="copyright"><span>© 2026 スマホ自動化ラボ</span><span>掲載情報は公開前に内容・リンクを確認してください。</span></div></div></footer>
+</body>
+</html>
