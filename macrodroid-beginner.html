@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacroDroid完全入門！初心者でもできるAndroid自動化10選｜スマホ自動化ラボ</title>
+<meta name="description" content="MacroDroidの基本から初心者でも試せるAndroid自動化10選まで、分かりやすく解説します。">
+<style>
+body{margin:0;background:#f5f7fb;color:#18212f;font-family:system-ui,sans-serif;line-height:1.9}
+header{background:#fff;padding:18px 5%;border-bottom:1px solid #ddd}
+header a{color:#2563eb;text-decoration:none;font-weight:bold}
+main{max-width:800px;margin:25px auto;padding:20px}
+article{background:white;padding:clamp(20px,5vw,42px);border-radius:16px}
+h1{font-size:2rem;line-height:1.4}
+h2{margin-top:2em;border-bottom:2px solid #e3e8f0;padding-bottom:8px}
+h3{margin-bottom:5px}
+.tag{color:#2563eb;font-weight:bold}
+.lead{font-size:1.08rem}
+.card{border:1px solid #ddd;border-radius:10px;padding:15px;margin:15px 0}
+.note{background:#eff6ff;border-left:4px solid #2563eb;padding:15px}
+footer{text-align:center;padding:25px;color:#667}
+a{color:#2563eb}
+</style>
+</head>
+<body>
+<header><a href="index.html">スマホ自動化ラボ</a></header>
+<main>
+<article>
+<p class="tag">スマホ自動化・入門</p>
+<h1>MacroDroid完全入門！初心者でもできるAndroid自動化10選</h1>
+<p class="lead">「毎回同じ操作をするのが面倒」「スマホが自動でやってくれたらいいのに」そんな悩みを解決してくれるのが、Android向け自動化アプリMacroDroidです。</p>
+
+<p>この記事では、MacroDroidを初めて使う人に向けて、基本の仕組みと初心者でも挑戦しやすい自動化アイデア10選を紹介します。</p>
+
+<div class="note"><b>この記事のポイント：</b>MacroDroidの基本は「トリガー」「アクション」「条件」の3つ。まずは簡単な通知から始めてみましょう。</div>
+
+<h2>1. MacroDroidとは？</h2>
+<p>MacroDroidは、Androidスマホの操作を自動化できるアプリです。</p>
+<p>あらかじめ条件や動作を設定しておくことで、特定のタイミングや状況に応じてスマホに処理を実行させることができます。</p>
+<ul>
+<li>電池残量が少なくなったら通知する</li>
+<li>毎朝決まった時間に通知を出す</li>
+<li>Bluetooth機器に接続したら知らせる</li>
+<li>特定の時間帯に音量を調整する</li>
+</ul>
+
+<h2>2. MacroDroidの基本は3つだけ</h2>
+<h3>トリガー：動作を開始するきっかけ</h3>
+<p>指定時刻になった、電池残量が減った、充電ケーブルを接続した、といった出来事です。</p>
+<h3>アクション：実際に行う動作</h3>
+<p>通知を表示する、音量を変更する、画面の明るさを変更するなどの動作です。</p>
+<h3>条件：動作させるための追加ルール</h3>
+<p>「平日の朝だけ実行する」など、特定の状況でだけ動作させるための設定です。</p>
+<p><b>トリガー（きっかけ）→ アクション（動作）</b>。必要に応じて条件を加える。これが基本です。</p>
+
+<h2>3. 初心者でもできる自動化10選</h2>
+
+<div class="card"><h3>① 電池残量が少なくなったら通知</h3><p>電池残量が20％以下になったら通知を表示。充電し忘れの防止に役立ちます。</p></div>
+<div class="card"><h3>② 充電を開始したら通知</h3><p>充電ケーブルを接続したタイミングで通知を表示します。</p></div>
+<div class="card"><h3>③ 充電が一定量になったら通知</h3><p>バッテリー残量が設定した数値に達したら知らせます。充電管理の目安にできます。</p></div>
+<div class="card"><h3>④ 毎朝決まった時間に通知</h3><p>持ち物や予定の確認など、毎日忘れたくないことを通知します。</p></div>
+<div class="card"><h3>⑤ Bluetooth機器に接続したら通知</h3><p>イヤホンや車載機器などに接続したときに通知を表示します。</p></div>
+<div class="card"><h3>⑥ 自宅のWi-Fiに接続したら通知</h3><p>自宅のWi-Fiに接続したタイミングで、帰宅後にやることを通知できます。</p></div>
+<div class="card"><h3>⑦ 夜になったら音量を調整</h3><p>決まった時間帯に音量を控えめにする設定です。</p></div>
+<div class="card"><h3>⑧ イヤホンを切断したら音量を調整</h3><p>イヤホンを外したタイミングで音量を下げるなどの動作を検討できます。</p></div>
+<div class="card"><h3>⑨ 水分補給のリマインダー</h3><p>一定時間ごとに通知を表示して、水分補給を思い出せるようにします。</p></div>
+<div class="card"><h3>⑩ アプリを起動したら通知</h3><p>特定のアプリを開いたときに、確認事項やメモを表示する使い方です。</p></div>
+
+<h2>4. 初めてのマクロを作ってみよう！</h2>
+<p>最初は「電池残量が20％以下になったら通知する」という簡単なマクロがおすすめです。</p>
+<ol>
+<li>MacroDroidをインストールして起動する</li>
+<li>新しいマクロを作成する</li>
+<li>トリガーから電池残量に関する項目を選ぶ</li>
+<li>20％以下になる条件を設定する</li>
+<li>アクションから通知表示を選ぶ</li>
+<li>通知の内容を入力する</li>
+<li>保存して動作を確認する</li>
+</ol>
+<p>最初から複雑な設定にする必要はありません。まずは通知だけの簡単なマクロから始めましょう。</p>
+
+<h2>5. MacroDroidがうまく動かないときは？</h2>
+<ul>
+<li><b>必要な権限：</b>通知や位置情報、Bluetoothなどの権限が許可されているか確認しましょう。</li>
+<li><b>省電力設定：</b>Androidのバッテリー最適化によって動作が制限されていないか確認しましょう。</li>
+<li><b>トリガー：</b>設定した条件が実際の状況と合っているか確認しましょう。</li>
+<li><b>テスト：</b>複数の動作を一度に設定せず、一つずつ確認しましょう。</li>
+</ul>
+
+<div class="note">Androidのバージョンやスマホのメーカーによって、利用できる機能や設定方法が異なる場合があります。必要な権限だけを許可し、内容を理解したうえで設定してください。</div>
+
+<h2>6. まとめ：スマホの面倒な作業を自動化しよう！</h2>
+<p>MacroDroidは、トリガー・アクション・条件を組み合わせて、Androidスマホのさまざまな操作を自動化できる便利なアプリです。</p>
+<p>最初は簡単な通知マクロから始めて、少しずつ自分の生活に合った自動化を増やしていきましょう。</p>
+<p><b>スマホに任せられることは、スマホに任せてしまいましょう！</b></p>
+
+<p style="font-size:.85rem;color:#667">※本記事は一般的な使い方の紹介です。機能や画面表示はアプリ・OSの更新によって変更される場合があります。最新情報はMacroDroidのアプリ内ヘルプや公式情報をご確認ください。</p>
+</article>
+</main>
+<footer>© スマホ自動化ラボ</footer>
+</body>
+</html>
