@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MacroDroidレシピ集｜コピペで使える自動化設定10選｜スマホ自動化ラボ</title>
+<meta name="description" content="MacroDroidの自動化レシピ10選を、トリガー・アクション・条件の形で紹介。自宅Wi-Fiでマナーモード解除、充電で画面常時点灯など、そのまま真似できる設定集です。">
+<link rel="canonical" href="https://hikkurikaeru.github.io/smartphone-automation-lab/macrodroid-recipes.html">
+<meta property="og:title" content="MacroDroidレシピ集｜コピペで使える自動化設定10選">
+<meta property="og:description" content="そのまま真似できるMacroDroidの自動化レシピ10選。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://hikkurikaeru.github.io/smartphone-automation-lab/macrodroid-recipes.html">
+<link rel="stylesheet" href="article.css">
+<style>.myun{display:flex;gap:12px;align-items:flex-start;background:#effbfc;border:1px solid #cdeef2;border-radius:14px;padding:14px 16px;margin:20px 0}.myun-icon{flex:0 0 auto;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;font-weight:800}.myun p{margin:0}.myun b{color:var(--blue)}</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark">S</span>スマホ自動化ラボ</a><a class="back" href="index.html">← トップへ戻る</a></div></header>
+<main class="page"><article class="article">
+<p class="eyebrow">MACRODROID RECIPES</p>
+<h1>MacroDroidレシピ集｜コピペで使える自動化設定10選</h1>
+<p class="updated">更新日：2026年12月29日</p>
+<p class="lead">MacroDroidのマクロは「トリガー（きっかけ）→アクション（やること）→条件（実行する条件）」で作ります。この記事では、そのまま真似して作れるレシピを10個紹介します。</p>
+<div class="myun"><span class="myun-icon">み</span><p><b>みゅん（AIアシスタント）</b>「こんにちは、案内役のみゅんです。レシピは全部作らなくて大丈夫。まずは“毎日やっている操作”に近いものを1つ選んで試してみてください」</p></div>
+<p class="note"><strong>無料版の注意：</strong>MacroDroidの無料版で作れるマクロは5個までです（仕様は変更される場合があります）。まずは効果の大きい5個に絞り、慣れてから追加を検討しましょう。</p>
+<h2>レシピの見方</h2>
+<p>各レシピは、MacroDroidでマクロを新規作成し、トリガー・アクション・条件を順に選ぶだけで作れる形にしています。機種やAndroidのバージョンによっては、権限の許可が必要なアクションや、使えない項目もあります。その場合は近い項目で代用してください。</p>
+<h2>1. 自宅Wi-Fiに接続したらマナーモード解除</h2>
+<p>帰宅するたびにマナーモードを切り替える手間をなくす定番レシピです。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>Wi-Fi接続（自宅のSSIDを指定）</td></tr><tr><th>アクション</th><td>マナーモード（サイレント）を解除し、着信音量を通常に戻す</td></tr><tr><th>条件</th><td>なし（夜間も鳴らしたくない場合は「時刻が7:00〜23:00」を追加）</td></tr></tbody></table></div>
+<h2>2. 充電を開始したら画面を常時点灯</h2>
+<p>レシピや動画を見ながら充電するときに、画面が消えなくて便利です。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>充電開始（電源接続）</td></tr><tr><th>アクション</th><td>画面消灯までの時間を長くする、または画面を常時点灯にする</td></tr><tr><th>条件</th><td>自宅Wi-Fiに接続中（外出先のモバイルバッテリー使用時は除外）</td></tr></tbody></table></div>
+<div class="myun"><span class="myun-icon">み</span><p><b>みゅん</b>「常時点灯は便利だけど、充電が終わったら元に戻すマクロもセットで作ると安心です。トリガーを“充電終了”にして、画面消灯時間を通常に戻しましょう」</p></div>
+<h2>3. 指定時刻に音量を下げる</h2>
+<p>就寝前に通知音で起こされないよう、夜は自動で静かにします。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>時刻（例：毎日23:00）</td></tr><tr><th>アクション</th><td>着信・通知音量を下げる、またはマナーモードにする</td></tr><tr><th>条件</th><td>曜日が月〜木（週末は遅くまで起きている人は金・土を除外）</td></tr></tbody></table></div>
+<h2>4. Bluetoothイヤホン接続で音楽アプリを起動</h2>
+<p>イヤホンをつけるだけで、いつもの音楽アプリが開きます。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>Bluetooth機器接続（自分のイヤホンを指定）</td></tr><tr><th>アクション</th><td>音楽アプリを起動し、メディア音量を好みの大きさにする</td></tr><tr><th>条件</th><td>画面がロック解除中（ポケットの中で勝手に開かないように）</td></tr></tbody></table></div>
+<h2>5. バッテリー20%で省電力モードに切り替え</h2>
+<p>電池が減ってきたら、明るさなどを自動で落として持ちを延ばします。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>バッテリー残量が20%以下になった</td></tr><tr><th>アクション</th><td>画面の明るさを下げ、可能なら省電力モードを有効にする</td></tr><tr><th>条件</th><td>充電中でない</td></tr></tbody></table></div>
+<div class="myun"><span class="myun-icon">み</span><p><b>みゅん</b>「ここまでの5個で、無料版の上限に届きます。まずはこの5個を試して、自分の生活に合うものだけ残すのがおすすめです」</p></div>
+<h2>6. 自宅Wi-Fiが切れたらマナーモードON</h2>
+<p>レシピ1の逆で、外出したら自動で静かになります。職場や電車で鳴らす心配が減ります。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>Wi-Fi切断（自宅のSSIDを指定）</td></tr><tr><th>アクション</th><td>マナーモード（バイブレーション）にする</td></tr><tr><th>条件</th><td>時刻が7:00〜22:00（夜中のルーター再起動などで誤作動しにくくする）</td></tr></tbody></table></div>
+<h2>7. 朝の指定時刻に音量を戻して天気アプリを開く</h2>
+<p>起床時刻に音量を通常へ戻し、天気をチェックする習慣を作ります。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>時刻（例：平日7:00）</td></tr><tr><th>アクション</th><td>マナーモードを解除し、天気アプリを起動する</td></tr><tr><th>条件</th><td>曜日が月〜金</td></tr></tbody></table></div>
+<h2>8. 動画アプリを開いたら明るさアップ＋自動回転ON</h2>
+<p>動画を見るときだけ、画面を見やすくします。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>アプリ起動（動画アプリを指定）</td></tr><tr><th>アクション</th><td>画面の明るさを上げ、自動回転をONにする</td></tr><tr><th>条件</th><td>バッテリー残量が30%以上</td></tr></tbody></table></div>
+<h2>9. 大事なアプリの通知だけ振動で知らせる</h2>
+<p>マナーモード中でも、家族からの連絡など大事な通知に気づけます。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>通知受信（対象アプリや送信者を指定）</td></tr><tr><th>アクション</th><td>バイブレーションを長めに振動させる、またはポップアップ表示する</td></tr><tr><th>条件</th><td>マナーモード中</td></tr></tbody></table></div>
+<h2>10. スマホを伏せたらマナーモードにする</h2>
+<p>会議や食事の前に、スマホを裏返すだけで静かにできます。</p>
+<div class="table-wrap"><table class="compare"><tbody><tr><th>トリガー</th><td>端末を伏せた（画面を下向きにした）</td></tr><tr><th>アクション</th><td>マナーモードにする</td></tr><tr><th>条件</th><td>自宅Wi-Fiに接続していない（家では鳴らしてよい場合）</td></tr></tbody></table></div>
+<div class="myun"><span class="myun-icon">み</span><p><b>みゅん</b>「伏せる・振るといった動きのトリガーは、ポケットやバッグの中で誤作動することもあります。条件を付けて、数日テストしてから本格運用しましょう」</p></div>
+<h2>うまく動かないときのチェック</h2>
+<ul><li><strong>権限を確認：</strong>通知や位置情報など、アクションによってはMacroDroidへの権限許可が必要です。</li><li><strong>条件が厳しすぎないか：</strong>動かないときは、まず条件を外してトリガーとアクションだけで試します。</li><li><strong>逆向きのマクロも作る：</strong>「接続したらON」には「切断したらOFF」のように、戻す設定をセットにすると快適です。</li><li><strong>無料版は5個まで：</strong>作りたいマクロが増えたら、効果の大きい順に優先順位を付けましょう。</li></ul>
+<div class="cta"><h2>まずは1個だけ作ってみよう</h2><p>MacroDroidの基本操作が不安な人は、先に入門記事で「トリガー→アクション→条件」の流れを確認してみてください。</p><p><a href="macrodroid-beginner.html">MacroDroidの使い方を読む →</a></p></div>
+<div class="myun"><span class="myun-icon">み</span><p><b>みゅん</b>「自動化は、作ること自体が目的じゃありません。毎日の“ちょっとした操作”が消えたら成功です。次は家電の自動化にも挑戦してみてくださいね」</p></div>
+<section class="related"><h2>関連記事</h2><ul><li><a href="switchbot-automation.html">スマホで家電を自動化する3つの設定｜SwitchBot入門</a></li><li><a href="macrodroid-beginner.html">MacroDroidの使い方</a></li><li><a href="android-automation-10.html">Android自動化アイデア10選</a></li><li><a href="index.html">トップページ</a></li></ul></section>
+</article></main>
+<footer class="site-footer">© スマホ自動化ラボ <a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a></footer>
+</body>
+</html>
